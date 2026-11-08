@@ -1,7 +1,5 @@
-# ps11
+# PS10 – Fire spread simulation
 
-# Instructions  
+Follow the steps in `simulations_exserise.ipynb` (Hebrew instructions also in the PDF).
 
-Follow the steps provided in the ipynb file. Instructions are also available in Hebrew in the .pdf file.
-
-Your task is to modify only the spread_fire function located in the spread_fire.py file.
+Implement only `spread_fire` in `spread_fire.py`, then commit to see your autograding score.
